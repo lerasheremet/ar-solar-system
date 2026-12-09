@@ -36,10 +36,15 @@
     </div>
 
     <a-scene
-        embedded
-        vr-mode-ui="enabled: false"
-        renderer="logarithmicDepthBuffer: true; antialias: true"
-        arjs="sourceType: webcam; debugUIEnabled: false; detectionMode: mono_and_matrix; matrixCodeType: 3x3;">
+            embedded
+            vr-mode-ui="enabled: false"
+            renderer="logarithmicDepthBuffer: true; antialias: true"
+            arjs="sourceType: webcam;
+                facingMode: environment;
+                sourceWidth: 1280; sourceHeight: 960;
+                displayWidth: 1280; displayHeight: 960;
+                debugUIEnabled: false;
+                detectionMode: mono_and_matrix; matrixCodeType: 3x3;">
 
         <a-marker id="marker" type="pattern" url="marker/pattern-space-milky-way.patt">
             <a-entity id="system" solar-system position="0 0.3 0" scale="0.5 0.5 0.5"></a-entity>
